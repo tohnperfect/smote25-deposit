@@ -1,5 +1,9 @@
 # SMOTE25: data and code for "SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached"
 
+![SMOTE: 25 Years of Magic. Cover image showing the SMOTE interpolation rule and three of its variations](assets/smote25_magic_cover.png)
+
+*The cover image is in this repository only; it is not part of the Zenodo record.*
+
 Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam (Department of Statistics, Faculty of Science, Khon Kaen University).
 
 This deposit holds the data and code behind the survey: the coding sheets of the three extractions (with the second
