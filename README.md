@@ -24,9 +24,30 @@ screening and check workbooks, and the model TabPFN-3.5 with its outputs: the re
 per fold or averaged, are not included, as the authors decided, because the model's license lets its outputs be used
 for non-commercial purposes only, while the data of this deposit carry CC BY 4.0. The scripts of the arm are included.
 
+## Versions of the paper
+
+*This section is in this repository only; it is not part of the Zenodo record.*
+
+The paper has a longer and a shorter version. Both are on arXiv under the identifier 2611.34511; the version number
+tells them apart.
+
+- **Longer version:** [arXiv:2611.34511v2](https://arxiv.org/abs/2611.34511v2), 26 November 2026. 61 pages, 10 figures,
+  and 17 tables, with the appendices in the paper and an online appendix of 55 pages as an ancillary file. (Version 1,
+  of 25 November 2026, differs from it in punctuation, in the abstract, and in one appendix.)
+  Cite as: Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam. SMOTE 25 Years of Magic: What
+  Has Been Done, What the Evidence Shows, and Whom It Reached. arXiv:2611.34511v2, 2026.
+- **Shorter version:** arXiv:2611.34511v3, December 2026. 36 pages, 3 figures, and 7 tables, with an online appendix
+  of 107 pages as an ancillary file. The main text keeps the findings and the core numbers; the detail and the
+  appendices of the longer version are in the online appendix. It is being posted to arXiv as a replacement, and
+  https://arxiv.org/abs/2611.34511v3 works once arXiv has announced it.
+  Cite as: Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam. SMOTE 25 Years of Magic: What
+  Has Been Done, What the Evidence Shows, and Whom It Reached. arXiv:2611.34511v3, 2026.
+
+The data and code of this deposit underlie both versions.
+
 ## How to cite
 
-Please cite the paper: Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam. SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached. arXiv:2611.34511. Journal version: to be added when the paper is published.
+Please cite the paper: Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam. SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached. arXiv:2611.34511 (see "Versions of the paper" above for the longer and the shorter version). Journal version: to be added when the paper is published.
 To cite these files: Thanapong Intharah, Pharamut Makjaroen, Kanvara Thawarorit, Supawit Chaingam. SMOTE25: data and code for "SMOTE 25 Years of Magic: What Has Been Done, What the Evidence Shows, and Whom It Reached". Zenodo, https://doi.org/10.5281/zenodo.24212321. The same
 files are in the GitHub repository https://github.com/tohnperfect/smote25-deposit.
 
